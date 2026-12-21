@@ -1,0 +1,39 @@
+{
+  "username": "StylixXD",
+  "displayName": "Ashu",
+  "handle": "@StylixXD",
+  "tagline": "I don't build just for the viewport. I build machines to work for me.",
+  "roleLine": "Student Developer · Tool Maker · Automation Engineer",
+  "location": "INDIA",
+  "accent": {
+    "dark": "#ff4d00",
+    "light": "#e04400"
+  },
+  "featuredRepos": [
+    "Styopify-Desktop",
+    "Portfolio",
+    "tg-bot",
+    "auto-scrap"
+  ],
+  "stack": [
+    {
+      "group": "LANGUAGES",
+      "items": ["Python", "TypeScript", "JavaScript", "C++", "Kotlin", "HTML / CSS"]
+    },
+    {
+      "group": "FRAMEWORKS",
+      "items": ["Next.js 15", "React 19", "Tailwind CSS v4", "Node.js", "SQLite FTS5"]
+    },
+    {
+      "group": "INFRA & OS",
+      "items": ["Docker", "Git / Actions", "Vercel", "Cloudflare", "Android", "Windows API"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "url": "https://stylixdev.vercel.app/", "kind": "globe" },
+    { "label": "Telegram", "url": "https://t.me/stylixXD", "kind": "send" },
+    { "label": "Email", "url": "mailto:stylixXD@gmail.com", "kind": "mail" },
+    { "label": "Repositories", "url": "https://github.com/StylixXD?tab=repositories", "kind": "repo" }
+  ],
+  "discordHandle": "itzboyashu"
+}

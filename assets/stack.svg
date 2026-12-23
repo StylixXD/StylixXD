@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="236" viewBox="0 0 840 236" fill="none">
+<defs>
+<style>svg { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.up { animation: up .75s cubic-bezier(.16,1,.3,1) both; }
+.pop { transform-box: fill-box; transform-origin: center; animation: pop .55s cubic-bezier(.34,1.56,.64,1) both; }
+.fade { animation: fade .9s ease both; }
+.spin { transform-box: fill-box; transform-origin: center; animation: spin 36s linear infinite; }
+.spin-r { transform-box: fill-box; transform-origin: center; animation: spin 26s linear infinite reverse; }
+.bob { transform-box: fill-box; transform-origin: center; animation: bob 6.5s ease-in-out infinite; }
+.pulse { animation: pulse 2.2s ease-in-out infinite; }
+.grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.1s cubic-bezier(.16,1,.3,1) both; }
+.wave { animation: wave 3.6s linear infinite; }
+@keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pop { from { opacity: 0; transform: scale(.72); } to { opacity: 1; transform: scale(1); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-7px) rotate(8deg); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes wave { from { transform: translateX(0); } to { transform: translateX(-80px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+
+</defs>
+
+<rect x="0.75" y="0.75" width="838.5" height="234.5" rx="28" fill="#09090b" stroke="#222226" stroke-width="1.5"/>
+<g class="up">
+  <rect x="24" y="22" width="40" height="40" rx="13" fill="#231109" stroke="#ff4d00" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(34 32) scale(0.84)" stroke="#ff783d" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>
+  </g>
+  <text x="78" y="48" fill="#fafafa" font-size="22" font-weight="700" letter-spacing="-0.02em">Tech stack</text>
+  <text x="814" y="46" fill="#71717a" font-size="12" text-anchor="end" class="mono">// 02</text>
+</g>
+<text x="26" y="104" fill="#71717a" font-size="11" font-weight="600" class="mono" letter-spacing="0.06em">LANGUAGES</text><g class="pop" style="animation-delay:0.10s">
+  <rect x="132" y="84" width="80" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="146" cy="100" r="3.8" fill="#3776ab"/>
+  <text x="156" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">Python</text>
+</g><g class="pop" style="animation-delay:0.14s">
+  <rect x="219.6" y="84" width="110" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="233.6" cy="100" r="3.8" fill="#3178c6"/>
+  <text x="243.6" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">TypeScript</text>
+</g><g class="pop" style="animation-delay:0.18s">
+  <rect x="337.6" y="84" width="110" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="351.6" cy="100" r="3.8" fill="#f1e05a"/>
+  <text x="361.6" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">JavaScript</text>
+</g><g class="pop" style="animation-delay:0.22s">
+  <rect x="455.6" y="84" width="78" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="469.6" cy="100" r="3.8" fill="#f34b7d"/>
+  <text x="479.6" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">C++</text>
+</g><g class="pop" style="animation-delay:0.26s">
+  <rect x="541.6" y="84" width="80" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="555.6" cy="100" r="3.8" fill="#A97BFF"/>
+  <text x="565.6" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">Kotlin</text>
+</g><g class="pop" style="animation-delay:0.30s">
+  <rect x="629.2" y="84" width="110" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="643.2" cy="100" r="3.8" fill="#e34c26"/>
+  <text x="653.2" y="104.5" fill="#fafafa" font-size="12.5" font-weight="500">HTML / CSS</text>
+</g><text x="26" y="150" fill="#71717a" font-size="11" font-weight="600" class="mono" letter-spacing="0.06em">FRAMEWORKS</text><g class="pop" style="animation-delay:0.18s">
+  <rect x="132" y="130" width="110" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="146" cy="146" r="3.8" fill="#fafafa"/>
+  <text x="156" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">Next.js 15</text>
+</g><g class="pop" style="animation-delay:0.22s">
+  <rect x="250.0" y="130" width="95" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="264.0" cy="146" r="3.8" fill="#61dafb"/>
+  <text x="274.0" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">React 19</text>
+</g><g class="pop" style="animation-delay:0.26s">
+  <rect x="352.8" y="130" width="118" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="366.8" cy="146" r="3.8" fill="#38bdf8"/>
+  <text x="376.8" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">Tailwind v4</text>
+</g><g class="pop" style="animation-delay:0.30s">
+  <rect x="478.4" y="130" width="87" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="492.4" cy="146" r="3.8" fill="#22c55e"/>
+  <text x="502.4" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">Node.js</text>
+</g><g class="pop" style="animation-delay:0.34s">
+  <rect x="573.5999999999999" y="130" width="87" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="587.5999999999999" cy="146" r="3.8" fill="#3ddc84"/>
+  <text x="597.5999999999999" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">Compose</text>
+</g><g class="pop" style="animation-delay:0.38s">
+  <rect x="668.8" y="130" width="118" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="682.8" cy="146" r="3.8" fill="#a1a1aa"/>
+  <text x="692.8" y="150.5" fill="#fafafa" font-size="12.5" font-weight="500">SQLite FTS5</text>
+</g><text x="26" y="196" fill="#71717a" font-size="11" font-weight="600" class="mono" letter-spacing="0.06em">INFRA &amp; OS</text><g class="pop" style="animation-delay:0.26s">
+  <rect x="132" y="176" width="80" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="146" cy="192" r="3.8" fill="#2496ed"/>
+  <text x="156" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Docker</text>
+</g><g class="pop" style="animation-delay:0.30s">
+  <rect x="219.6" y="176" width="133" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="233.6" cy="192" r="3.8" fill="#f05032"/>
+  <text x="243.6" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Git / Actions</text>
+</g><g class="pop" style="animation-delay:0.34s">
+  <rect x="360.4" y="176" width="80" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="374.4" cy="192" r="3.8" fill="#fafafa"/>
+  <text x="384.4" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Vercel</text>
+</g><g class="pop" style="animation-delay:0.38s">
+  <rect x="448.0" y="176" width="110" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="462.0" cy="192" r="3.8" fill="#f38020"/>
+  <text x="472.0" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Cloudflare</text>
+</g><g class="pop" style="animation-delay:0.42s">
+  <rect x="566.0" y="176" width="87" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="580.0" cy="192" r="3.8" fill="#3ddc84"/>
+  <text x="590.0" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Android</text>
+</g><g class="pop" style="animation-delay:0.46s">
+  <rect x="661.2" y="176" width="118" height="32" rx="16" fill="#111114" stroke="#222226" stroke-width="1"/>
+  <circle cx="675.2" cy="192" r="3.8" fill="#0078d6"/>
+  <text x="685.2" y="196.5" fill="#fafafa" font-size="12.5" font-weight="500">Windows API</text>
+</g>
+
+</svg>

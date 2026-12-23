@@ -44,9 +44,9 @@
   <text x="243" y="156" fill="#64748b" font-size="11">Across projects</text>
 </g><g class="up" style="animation-delay:0.22s">
   <rect x="426" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
-  <text x="444" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">CONTRIBUTIONS</text>
-  <text x="444" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">54</text>
-  <text x="444" y="156" fill="#64748b" font-size="11">Year to date</text>
+  <text x="444" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">YOUR COMMITS</text>
+  <text x="444" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">43</text>
+  <text x="444" y="156" fill="#64748b" font-size="11">Pushed this year</text>
 </g><g class="up" style="animation-delay:0.29s">
   <rect x="627" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
   <text x="645" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">FOLLOWERS</text>

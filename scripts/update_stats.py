@@ -138,6 +138,7 @@ def fetch_github_data():
           }
         }
         contributionsCollection {
+          totalCommitContributions
           contributionCalendar {
             totalContributions
             weeks {
@@ -253,11 +254,11 @@ def compute_languages(repo_nodes):
     return merged[:5]
 
 
-def make_stats(public_repos, total_stars, total_contribs, followers, langs):
+def make_stats(public_repos, total_stars, total_commits, followers, langs):
     kpis = [
         ("PUBLIC REPOS", str(public_repos), "Shipped & open"),
         ("TOTAL STARS", str(total_stars), "Across projects"),
-        ("CONTRIBUTIONS", str(total_contribs), "Year to date"),
+        ("YOUR COMMITS", str(total_commits), "Pushed this year"),
         ("FOLLOWERS", str(followers), "Growing steadily"),
     ]
     kpi_svg = ""
@@ -317,7 +318,7 @@ def make_streak(streaks, created_at):
 
 <!-- Left: Total -->
 <g class="up" style="animation-delay:0.1s">
-  <text x="150" y="56" fill="{TEXT_MUTED}" font-size="11" font-weight="600" text-anchor="middle" class="mono" letter-spacing="0.08em">TOTAL CONTRIBUTIONS</text>
+  <text x="150" y="56" fill="{TEXT_MUTED}" font-size="11" font-weight="600" text-anchor="middle" class="mono" letter-spacing="0.08em">YOUR ACTIVITY</text>
   <text x="150" y="102" fill="{TEXT}" font-size="40" font-weight="800" text-anchor="middle" letter-spacing="-0.03em">{esc(streaks["total"])}</text>
   <text x="150" y="128" fill="{TEXT_MUTED}" font-size="12" text-anchor="middle">{esc(joined_label)}</text>
 </g>
@@ -387,10 +388,11 @@ def main():
     followers = user["followers"]["totalCount"]
     stars_by_name = {r["name"]: r["stargazerCount"] for r in repo_nodes}
 
+    total_commits = user["contributionsCollection"]["totalCommitContributions"]
     streaks = compute_streaks(user["contributionsCollection"]["contributionCalendar"])
     langs = compute_languages(repo_nodes)
 
-    make_stats(public_repos, total_stars, streaks["total"], followers, langs)
+    make_stats(public_repos, total_stars, total_commits, followers, langs)
     make_streak(streaks, user["createdAt"])
     for fname, title, d1, d2, lang, col, delay in FEATURED_PROJECTS:
         make_project(fname, title, d1, d2, lang, col, stars_by_name.get(title, 0), delay)

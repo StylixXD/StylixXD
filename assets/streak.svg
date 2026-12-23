@@ -28,7 +28,7 @@
 <!-- Left: Total -->
 <g class="up" style="animation-delay:0.1s">
   <text x="150" y="56" fill="#64748b" font-size="11" font-weight="600" text-anchor="middle" class="mono" letter-spacing="0.08em">YOUR ACTIVITY</text>
-  <text x="150" y="102" fill="#f8fafc" font-size="40" font-weight="800" text-anchor="middle" letter-spacing="-0.03em">55</text>
+  <text x="150" y="102" fill="#f8fafc" font-size="40" font-weight="800" text-anchor="middle" letter-spacing="-0.03em">56</text>
   <text x="150" y="128" fill="#64748b" font-size="12" text-anchor="middle">Aug 2026 – Present</text>
 </g>
 

@@ -23,12 +23,12 @@
 
 </defs>
 
-<rect x="0.75" y="0.75" width="199.5" height="52.5" rx="18" fill="#09090b" stroke="#222226" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="199.5" height="52.5" rx="18" fill="#09090b" stroke="#1e2630" stroke-width="1.5"/>
 <g class="up" style="animation-delay:0.19s">
-  <rect x="11" y="10" width="34" height="34" rx="11" fill="#111114" stroke="#222226" stroke-width="1"/>
-  <g transform="translate(19 18) scale(0.75)" stroke="#ff783d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></g>
-  <text x="55" y="25" fill="#fafafa" font-size="13.5" font-weight="600">Email</text>
-  <text x="55" y="40" fill="#71717a" font-size="11" class="mono">stylixXD@gmail.com</text>
+  <rect x="11" y="10" width="34" height="34" rx="11" fill="#101216" stroke="#1e2630" stroke-width="1"/>
+  <g transform="translate(19 18) scale(0.75)" stroke="#7dd3fc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></g>
+  <text x="55" y="25" fill="#f8fafc" font-size="13.5" font-weight="600">Email</text>
+  <text x="55" y="40" fill="#64748b" font-size="11" class="mono">stylixXD@gmail.com</text>
 </g>
 
 </svg>

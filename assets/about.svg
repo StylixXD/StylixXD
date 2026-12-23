@@ -23,30 +23,30 @@
 
 </defs>
 
-<rect x="0.75" y="0.75" width="838.5" height="242.5" rx="28" fill="#09090b" stroke="#222226" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="838.5" height="242.5" rx="28" fill="#09090b" stroke="#1e2630" stroke-width="1.5"/>
 <g class="up">
-  <rect x="24" y="22" width="40" height="40" rx="13" fill="#231109" stroke="#ff4d00" stroke-opacity="0.45" stroke-width="1.2"/>
-  <g transform="translate(34 32) scale(0.84)" stroke="#ff783d" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="24" y="22" width="40" height="40" rx="13" fill="#0c1f2c" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(34 32) scale(0.84)" stroke="#7dd3fc" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
   </g>
-  <text x="78" y="48" fill="#fafafa" font-size="22" font-weight="700" letter-spacing="-0.02em">About me</text>
-  <text x="814" y="46" fill="#71717a" font-size="12" text-anchor="end" class="mono">// 01</text>
+  <text x="78" y="48" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="-0.02em">About me</text>
+  <text x="814" y="46" fill="#64748b" font-size="12" text-anchor="end" class="mono">// 01</text>
 </g>
 <g class="up" style="animation-delay:0.12s">
-  <rect x="24" y="82" width="792" height="41" rx="14" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <rect x="34" y="89" width="27" height="27" rx="9" fill="#231109" stroke="#ff4d00" stroke-opacity="0.35" stroke-width="1"/>
-  <g transform="translate(40 7) translate(0 88) scale(0.62)" stroke="#ff783d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></g>
-  <text x="72" y="107.5" fill="#fafafa" font-size="14.5" font-weight="500">Building automation engines, bots &amp; high-speed utilities that work for me</text>
+  <rect x="24" y="82" width="792" height="41" rx="14" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <rect x="34" y="89" width="27" height="27" rx="9" fill="#0c1f2c" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(40 7) translate(0 88) scale(0.62)" stroke="#7dd3fc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></g>
+  <text x="72" y="107.5" fill="#f8fafc" font-size="14.5" font-weight="500">Building automation engines, bots &amp; high-speed utilities that work for me</text>
 </g><g class="up" style="animation-delay:0.21s">
-  <rect x="24" y="131" width="792" height="41" rx="14" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <rect x="34" y="138" width="27" height="27" rx="9" fill="#231109" stroke="#ff4d00" stroke-opacity="0.35" stroke-width="1"/>
-  <g transform="translate(40 7) translate(0 137) scale(0.62)" stroke="#ff783d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
-  <text x="72" y="156.5" fill="#fafafa" font-size="14.5" font-weight="500">Shipping native Android &amp; desktop apps with Kotlin, Compose &amp; TypeScript</text>
+  <rect x="24" y="131" width="792" height="41" rx="14" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <rect x="34" y="138" width="27" height="27" rx="9" fill="#0c1f2c" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(40 7) translate(0 137) scale(0.62)" stroke="#7dd3fc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+  <text x="72" y="156.5" fill="#f8fafc" font-size="14.5" font-weight="500">Shipping native Android &amp; desktop apps with Kotlin, Compose &amp; TypeScript</text>
 </g><g class="up" style="animation-delay:0.30s">
-  <rect x="24" y="180" width="792" height="41" rx="14" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <rect x="34" y="187" width="27" height="27" rx="9" fill="#231109" stroke="#ff4d00" stroke-opacity="0.35" stroke-width="1"/>
-  <g transform="translate(40 7) translate(0 186) scale(0.62)" stroke="#ff783d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></g>
-  <text x="72" y="205.5" fill="#fafafa" font-size="14.5" font-weight="500">Focused on obsidian dark UI, local-first software &amp; zero-bloat systems</text>
+  <rect x="24" y="180" width="792" height="41" rx="14" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <rect x="34" y="187" width="27" height="27" rx="9" fill="#0c1f2c" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(40 7) translate(0 186) scale(0.62)" stroke="#7dd3fc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></g>
+  <text x="72" y="205.5" fill="#f8fafc" font-size="14.5" font-weight="500">Focused on obsidian dark UI, local-first software &amp; zero-bloat systems</text>
 </g>
 
 </svg>

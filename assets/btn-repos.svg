@@ -23,7 +23,7 @@
 
 </defs>
 
-<rect x="1" y="1" width="208" height="46" rx="23" fill="#09090b" stroke="#222226" stroke-width="1.5"/>
-<text x="105.0" y="29" fill="#fafafa" font-size="14" font-weight="600" text-anchor="middle">All repositories  ↗</text>
+<rect x="1" y="1" width="208" height="46" rx="23" fill="#09090b" stroke="#1e2630" stroke-width="1.5"/>
+<text x="105.0" y="29" fill="#f8fafc" font-size="14" font-weight="600" text-anchor="middle">All repositories  ↗</text>
 
 </svg>

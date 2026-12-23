@@ -23,47 +23,47 @@
 <clipPath id="langBar"><rect x="24" y="196" width="792" height="12" rx="6"/></clipPath>
 </defs>
 
-<rect x="0.75" y="0.75" width="838.5" height="262.5" rx="28" fill="#09090b" stroke="#222226" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="838.5" height="262.5" rx="28" fill="#09090b" stroke="#1e2630" stroke-width="1.5"/>
 <g class="up">
-  <rect x="24" y="22" width="40" height="40" rx="13" fill="#231109" stroke="#ff4d00" stroke-opacity="0.45" stroke-width="1.2"/>
-  <g transform="translate(34 32) scale(0.84)" stroke="#ff783d" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="24" y="22" width="40" height="40" rx="13" fill="#0c1f2c" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(34 32) scale(0.84)" stroke="#7dd3fc" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M18 20V10M12 20V4M6 20v-6"/>
   </g>
-  <text x="78" y="48" fill="#fafafa" font-size="22" font-weight="700" letter-spacing="-0.02em">GitHub activity</text>
-  <text x="814" y="46" fill="#71717a" font-size="12" text-anchor="end" class="mono">// 03</text>
+  <text x="78" y="48" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="-0.02em">GitHub activity</text>
+  <text x="814" y="46" fill="#64748b" font-size="12" text-anchor="end" class="mono">// 03</text>
 </g>
 <g class="up" style="animation-delay:0.08s">
-  <rect x="24" y="82" width="189" height="84" rx="18" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <text x="42" y="106" fill="#71717a" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">PUBLIC REPOS</text>
-  <text x="42" y="139" fill="#fafafa" font-size="30" font-weight="800" letter-spacing="-0.03em">11</text>
-  <text x="42" y="156" fill="#71717a" font-size="11">Shipped &amp; open</text>
+  <rect x="24" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <text x="42" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">PUBLIC REPOS</text>
+  <text x="42" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">11</text>
+  <text x="42" y="156" fill="#64748b" font-size="11">Shipped &amp; open</text>
 </g><g class="up" style="animation-delay:0.15s">
-  <rect x="225" y="82" width="189" height="84" rx="18" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <text x="243" y="106" fill="#71717a" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">TOTAL STARS</text>
-  <text x="243" y="139" fill="#fafafa" font-size="30" font-weight="800" letter-spacing="-0.03em">11</text>
-  <text x="243" y="156" fill="#71717a" font-size="11">Across projects</text>
+  <rect x="225" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <text x="243" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">TOTAL STARS</text>
+  <text x="243" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">11</text>
+  <text x="243" y="156" fill="#64748b" font-size="11">Across projects</text>
 </g><g class="up" style="animation-delay:0.22s">
-  <rect x="426" y="82" width="189" height="84" rx="18" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <text x="444" y="106" fill="#71717a" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">CONTRIBUTIONS</text>
-  <text x="444" y="139" fill="#fafafa" font-size="30" font-weight="800" letter-spacing="-0.03em">51</text>
-  <text x="444" y="156" fill="#71717a" font-size="11">Year to date</text>
+  <rect x="426" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <text x="444" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">CONTRIBUTIONS</text>
+  <text x="444" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">51</text>
+  <text x="444" y="156" fill="#64748b" font-size="11">Year to date</text>
 </g><g class="up" style="animation-delay:0.29s">
-  <rect x="627" y="82" width="189" height="84" rx="18" fill="#111114" stroke="#1a1a1e" stroke-width="1"/>
-  <text x="645" y="106" fill="#71717a" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">FOLLOWERS</text>
-  <text x="645" y="139" fill="#fafafa" font-size="30" font-weight="800" letter-spacing="-0.03em">2</text>
-  <text x="645" y="156" fill="#71717a" font-size="11">Growing steadily</text>
+  <rect x="627" y="82" width="189" height="84" rx="18" fill="#101216" stroke="#171d26" stroke-width="1"/>
+  <text x="645" y="106" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">FOLLOWERS</text>
+  <text x="645" y="139" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-0.03em">2</text>
+  <text x="645" y="156" fill="#64748b" font-size="11">Growing steadily</text>
 </g>
-<text x="24" y="186" fill="#71717a" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">MOST USED LANGUAGES</text>
+<text x="24" y="186" fill="#64748b" font-size="10.5" font-weight="600" class="mono" letter-spacing="0.06em">MOST USED LANGUAGES</text>
 <g clip-path="url(#langBar)" class="grow" style="animation-delay:0.35s">
   <rect x="24.0" y="196" width="397.6" height="12" fill="#A97BFF"/><rect x="421.6" y="196" width="361.2" height="12" fill="#3178c6"/><rect x="782.7" y="196" width="20.6" height="12" fill="#f1e05a"/><rect x="803.3" y="196" width="11.1" height="12" fill="#e34c26"/><rect x="814.4" y="196" width="2.5" height="12" fill="#dea584"/>
 </g>
 <g class="fade" style="animation-delay:0.5s">
   <circle cx="28" cy="230" r="4" fill="#A97BFF"/>
-<text x="38" y="234" fill="#a1a1aa" font-size="12" font-weight="500">Kotlin <tspan fill="#71717a" class="mono">50.2%</tspan></text><circle cx="176" cy="230" r="4" fill="#3178c6"/>
-<text x="186" y="234" fill="#a1a1aa" font-size="12" font-weight="500">TypeScript <tspan fill="#71717a" class="mono">45.6%</tspan></text><circle cx="324" cy="230" r="4" fill="#f1e05a"/>
-<text x="334" y="234" fill="#a1a1aa" font-size="12" font-weight="500">JavaScript <tspan fill="#71717a" class="mono">2.6%</tspan></text><circle cx="472" cy="230" r="4" fill="#e34c26"/>
-<text x="482" y="234" fill="#a1a1aa" font-size="12" font-weight="500">HTML / CSS <tspan fill="#71717a" class="mono">1.4%</tspan></text><circle cx="628" cy="230" r="4" fill="#dea584"/>
-<text x="638" y="234" fill="#a1a1aa" font-size="12" font-weight="500">Rust <tspan fill="#71717a" class="mono">0.2%</tspan></text>
+<text x="38" y="234" fill="#94a3b8" font-size="12" font-weight="500">Kotlin <tspan fill="#64748b" class="mono">50.2%</tspan></text><circle cx="176" cy="230" r="4" fill="#3178c6"/>
+<text x="186" y="234" fill="#94a3b8" font-size="12" font-weight="500">TypeScript <tspan fill="#64748b" class="mono">45.6%</tspan></text><circle cx="324" cy="230" r="4" fill="#f1e05a"/>
+<text x="334" y="234" fill="#94a3b8" font-size="12" font-weight="500">JavaScript <tspan fill="#64748b" class="mono">2.6%</tspan></text><circle cx="472" cy="230" r="4" fill="#e34c26"/>
+<text x="482" y="234" fill="#94a3b8" font-size="12" font-weight="500">HTML / CSS <tspan fill="#64748b" class="mono">1.4%</tspan></text><circle cx="628" cy="230" r="4" fill="#dea584"/>
+<text x="638" y="234" fill="#94a3b8" font-size="12" font-weight="500">Rust <tspan fill="#64748b" class="mono">0.2%</tspan></text>
 </g>
 
 </svg>

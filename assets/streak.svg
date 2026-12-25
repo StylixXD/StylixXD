@@ -40,9 +40,9 @@
   <g class="spin" style="transform-origin:420px 86px">
     <circle cx="420" cy="86" r="56" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 250"/>
   </g>
-  <text x="420" y="84" fill="#f8fafc" font-size="38" font-weight="800" text-anchor="middle" letter-spacing="-0.03em">2</text>
+  <text x="420" y="84" fill="#f8fafc" font-size="38" font-weight="800" text-anchor="middle" letter-spacing="-0.03em">0</text>
   <text x="420" y="104" fill="#bae6fd" font-size="10.5" font-weight="700" text-anchor="middle" class="mono" letter-spacing="0.08em">CURRENT STREAK</text>
-  <text x="420" y="120" fill="#64748b" font-size="10.5" text-anchor="middle">Dec 22 – Dec 23</text>
+  <text x="420" y="120" fill="#64748b" font-size="10.5" text-anchor="middle">No activity yet</text>
 </g>
 
 <line x1="548" y1="36" x2="548" y2="136" stroke="#1e2630" stroke-width="1"/>
